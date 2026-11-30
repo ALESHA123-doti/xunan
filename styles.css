@@ -2087,3 +2087,9 @@ body {font-size:18px;line-height:1.6}
   #home .hero-copy > .hero-points + .hero-actions,
   #home .hero-copy > .hero-points + .button { position: static; margin: 32px 0 0 !important; padding-top: 0; }
 }
+
+/* Compact inspection description and align its action with the other slides. */
+@media (min-width: 701px) {
+  #home .hero-slide:nth-child(2) .hero-copy > p.hero-lead { font-size: 17px; line-height: 1.45; min-height: 0; margin-bottom: 0; }
+  #home .hero-slide:nth-child(2) .hero-copy > .button { bottom: 104px; }
+}
