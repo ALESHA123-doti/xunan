@@ -2083,7 +2083,7 @@ body {font-size:18px;line-height:1.6}
 @media (min-width: 701px) {
   #home .hero-slide:first-child .hero-copy > p.hero-lead,
   #home .hero-slide:nth-child(3) .hero-copy > p.hero-lead { min-height: 0; margin-bottom: 0; }
-  #home .hero-copy > .hero-points { margin: 24px 0 0; }
+  #home .hero-copy > .hero-points { margin: 32px 0 0; }
   #home .hero-copy > .hero-points + .hero-actions,
-  #home .hero-copy > .hero-points + .button { position: static; margin: 24px 0 0 !important; padding-top: 0; }
+  #home .hero-copy > .hero-points + .button { position: static; margin: 32px 0 0 !important; padding-top: 0; }
 }
