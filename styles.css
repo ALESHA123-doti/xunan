@@ -2134,3 +2134,18 @@ body {font-size:18px;line-height:1.6}
   -webkit-mask-image: radial-gradient(ellipse 58% 58% at center, #000 38%, rgba(0,0,0,.95) 53%, rgba(0,0,0,.65) 72%, rgba(0,0,0,.15) 90%, transparent 100%);
   mask-image: radial-gradient(ellipse 58% 58% at center, #000 38%, rgba(0,0,0,.95) 53%, rgba(0,0,0,.65) 72%, rgba(0,0,0,.15) 90%, transparent 100%);
 }
+
+/* Vertically center the entire hero copy, preserving left alignment. */
+@media (min-width: 701px) {
+  #home .hero-slide .hero-copy {
+    justify-content: center;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+/* Moderate photo shading with soft edges. */
+#home .hero-slide .hero-image-slot > img {
+  filter: brightness(.93) saturate(.88);
+  -webkit-mask-image: radial-gradient(ellipse 54% 54% at center, #000 30%, rgba(0,0,0,.9) 46%, rgba(0,0,0,.55) 65%, rgba(0,0,0,.12) 85%, transparent 100%);
+  mask-image: radial-gradient(ellipse 54% 54% at center, #000 30%, rgba(0,0,0,.9) 46%, rgba(0,0,0,.55) 65%, rgba(0,0,0,.12) 85%, transparent 100%);
+}
