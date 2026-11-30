@@ -2082,15 +2082,15 @@ body {font-size:18px;line-height:1.6}
 /* Balance the desktop hero's top and bottom whitespace on all slides. */
 @media (min-width: 901px) {
   #home.hero {
-    height: calc(596px - clamp(48px, 5.5vw, 76px));
+    height: calc(586px - clamp(48px, 5.5vw, 76px));
     min-height: 0;
   }
   #home .hero-copy {
     padding-top: 36px;
-    padding-bottom: 36px;
+    padding-bottom: 26px;
   }
   #home .hero-copy > .hero-actions,
   #home .hero-copy > .button {
-    bottom: 36px;
+    bottom: 26px;
   }
 }
