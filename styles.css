@@ -2115,3 +2115,11 @@ body {font-size:18px;line-height:1.6}
   #home .hero-copy > .hero-actions { gap: 8px; }
   #home .hero-copy .hero-actions .button { min-width: 0; }
 }
+
+/* Equal visible spacing above and below the hero selling points. */
+@media (min-width: 701px) {
+  #home .hero-copy .hero-lead { min-height: 0; }
+  #home .hero-copy .hero-points { margin-top: 20px; margin-bottom: 0; }
+  #home .hero-copy .hero-points + .hero-actions,
+  #home .hero-copy .hero-points + .button { margin-top: 20px !important; }
+}
