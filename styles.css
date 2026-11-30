@@ -2070,3 +2070,11 @@ body {font-size:18px;line-height:1.6}
     line-height: 1.4;
   }
 }
+
+/* Compact process cards on desktop only. */
+@media (min-width: 901px) {
+  #process .process-steps article {
+    min-height: 205px;
+    padding: 14px 18px;
+  }
+}
