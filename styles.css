@@ -2079,13 +2079,18 @@ body {font-size:18px;line-height:1.6}
   }
 }
 
-/* Reduce the desktop hero's top whitespace on all slides. */
+/* Balance the desktop hero's top and bottom whitespace on all slides. */
 @media (min-width: 901px) {
+  #home.hero {
+    height: calc(596px - clamp(48px, 5.5vw, 76px));
+    min-height: 0;
+  }
   #home .hero-copy {
     padding-top: 36px;
+    padding-bottom: 36px;
   }
   #home .hero-copy > .hero-actions,
   #home .hero-copy > .button {
-    bottom: calc(76px + clamp(48px, 5.5vw, 76px) - 36px);
+    bottom: 36px;
   }
 }
