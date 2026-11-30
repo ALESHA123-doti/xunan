@@ -2079,26 +2079,59 @@ body {font-size:18px;line-height:1.6}
   }
 }
 
-/* Compact, equal gaps between description, points and actions on the first and third slides. */
+/* Shared hero layout: identical tracks and typography for every slide. */
 @media (min-width: 701px) {
-  #home .hero-slide:first-child .hero-copy > p.hero-lead,
-  #home .hero-slide:nth-child(3) .hero-copy > p.hero-lead { min-height: 0; margin-bottom: 0; }
-  #home .hero-copy > .hero-points { margin: 32px 0 0; }
-  #home .hero-copy > .hero-points + .hero-actions,
-  #home .hero-copy > .hero-points + .button { position: static; margin: 32px 0 0 !important; padding-top: 0; }
-}
-
-/* Compact inspection description and align its action with the other slides. */
-@media (min-width: 701px) {
-  #home .hero-slide:nth-child(2) .hero-copy > p.hero-lead { font-size: 17px; line-height: 1.45; min-height: 0; margin-bottom: 0; }
-  #home .hero-slide:nth-child(2) .hero-copy > .button { bottom: 104px; }
-}
-
-/* Align the first slide actions with the inspection slide baseline. */
-@media (min-width: 701px) {
-  #home .hero-slide:first-child .hero-copy > .hero-actions {
-    position: absolute;
-    bottom: 104px;
-    margin: 0 !important;
+  #home.hero {
+    --hero-title-size: clamp(36px, 4vw, 56px);
+    --hero-title-row: 2.12em;
+    --hero-lead-size: 19px;
+    --hero-lead-row: 86px;
+    --hero-points-row: 44px;
+    height: 600px;
   }
+  #home .hero-slide .hero-copy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 22px var(--hero-title-row) var(--hero-lead-row) var(--hero-points-row) 56px;
+    font-size: var(--hero-title-size);
+    align-content: center;
+    align-items: start;
+    justify-items: start;
+    row-gap: 22px;
+    padding-top: 0;
+    padding-bottom: 0;
+    width: 66%;
+  }
+  #home .hero-copy > .eyebrow {
+    grid-row: 1; margin: 0; min-height: 0; font-size: 14px;
+  }
+  #home .hero-copy > h1 {
+    grid-row: 2; margin: 0; min-height: 0; max-width: 100%;
+    font-size: var(--hero-title-size); line-height: 1.06;
+  }
+  #home .hero-slide .hero-copy > p.hero-lead {
+    grid-row: 3; margin: 0; min-height: 0; max-width: 640px;
+    font-size: var(--hero-lead-size); line-height: 1.45;
+  }
+  #home .hero-copy > .hero-points {
+    grid-row: 4; margin: 0; align-self: center; font-size: 15px;
+  }
+  #home .hero-copy > .hero-actions,
+  #home .hero-copy > .button {
+    grid-row: 5; position: static; margin: 0 !important; padding-top: 0;
+    align-self: start; min-height: 56px;
+  }
+  #home .hero-copy > .hero-actions .button { min-height: 56px; }
+}
+@media (min-width: 701px) and (max-width: 1199px) {
+  #home.hero {
+    --hero-title-size: clamp(32px, 4vw, 46px);
+    --hero-title-row: 3.18em;
+    --hero-lead-size: 17px;
+    --hero-lead-row: 100px;
+    --hero-points-row: 56px;
+    height: 600px;
+  }
+  #home .hero-slide .hero-copy { width: 72%; row-gap: 16px; }
+  #home .hero-copy > .hero-points { font-size: 14px; }
 }
