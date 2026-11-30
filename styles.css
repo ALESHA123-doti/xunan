@@ -2135,3 +2135,17 @@ body {font-size:18px;line-height:1.6}
   #home .hero-slide .hero-copy { width: 72%; row-gap: 16px; }
   #home .hero-copy > .hero-points { font-size: 14px; }
 }
+
+/* Compact the shared hero vertically and brighten photos away from their left edge. */
+@media (min-width: 701px) {
+  #home.hero { height: 550px; min-height: 550px; }
+  #home .hero-slide .hero-image-slot > img { filter: brightness(.98) saturate(.9); }
+  #home .hero-slide .hero-image-slot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(27,16,16,.22) 0%, rgba(27,16,16,.15) 25%, transparent 55%);
+    filter: none;
+  }
+}
