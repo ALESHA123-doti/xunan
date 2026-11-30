@@ -2093,3 +2093,12 @@ body {font-size:18px;line-height:1.6}
   #home .hero-slide:nth-child(2) .hero-copy > p.hero-lead { font-size: 17px; line-height: 1.45; min-height: 0; margin-bottom: 0; }
   #home .hero-slide:nth-child(2) .hero-copy > .button { bottom: 104px; }
 }
+
+/* Align the first slide actions with the inspection slide baseline. */
+@media (min-width: 701px) {
+  #home .hero-slide:first-child .hero-copy > .hero-actions {
+    position: absolute;
+    bottom: 104px;
+    margin: 0 !important;
+  }
+}
