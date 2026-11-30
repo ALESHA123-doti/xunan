@@ -2094,3 +2094,24 @@ body {font-size:18px;line-height:1.6}
     bottom: 26px;
   }
 }
+
+/* Bring hero points and actions closer to the copy on desktop and tablets. */
+@media (min-width: 701px) {
+  #home .hero-copy .hero-points { margin-top: 14px; }
+  #home .hero-copy > .hero-actions,
+  #home .hero-copy > .button {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    margin: 20px 0 0 !important;
+    padding-top: 0;
+  }
+  #home .hero-copy > .hero-actions { min-height: 0; }
+}
+@media (min-width: 701px) and (max-width: 1366px) and (pointer: coarse) {
+  #home .hero-copy { width: 66%; padding-top: 36px; padding-bottom: 24px; }
+  #home .hero-copy .hero-lead { min-height: 0; }
+  #home .hero-copy h1 { min-height: 0; }
+  #home .hero-copy > .hero-actions { gap: 8px; }
+  #home .hero-copy .hero-actions .button { min-width: 0; }
+}
