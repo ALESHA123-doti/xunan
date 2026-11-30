@@ -2149,15 +2149,3 @@ body {font-size:18px;line-height:1.6}
     filter: none;
   }
 }
-
-/* Directional feathering: strong left fade, gentle remaining edges. */
-@media (min-width: 701px) {
-  #home .hero-slide .hero-image-slot > img {
-    filter: brightness(1) saturate(.94);
-    -webkit-mask-image: radial-gradient(ellipse 75% 85% at 65% 50%, #000 45%, rgba(0,0,0,.95) 65%, rgba(0,0,0,.65) 85%, transparent 100%);
-    mask-image: radial-gradient(ellipse 75% 85% at 65% 50%, #000 45%, rgba(0,0,0,.95) 65%, rgba(0,0,0,.65) 85%, transparent 100%);
-  }
-  #home .hero-slide .hero-image-slot::after {
-    background: linear-gradient(90deg, #1b1010 0%, rgba(27,16,16,.94) 12%, rgba(27,16,16,.65) 27%, rgba(27,16,16,.18) 48%, transparent 65%);
-  }
-}
