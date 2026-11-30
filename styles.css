@@ -2123,3 +2123,14 @@ body {font-size:18px;line-height:1.6}
   #home .hero-copy .hero-points + .hero-actions,
   #home .hero-copy .hero-points + .button { margin-top: 20px !important; }
 }
+
+/* Match the actual text-to-points and points-to-button gaps; soften photo shading. */
+@media (min-width: 701px) {
+  #home .hero-copy > p.hero-lead { min-height: 0; margin-bottom: 0; }
+  #home .hero-copy > .hero-points { margin: 20px 0 0; }
+}
+#home .hero-slide .hero-image-slot > img {
+  filter: brightness(1.04) saturate(.94);
+  -webkit-mask-image: radial-gradient(ellipse 58% 58% at center, #000 38%, rgba(0,0,0,.95) 53%, rgba(0,0,0,.65) 72%, rgba(0,0,0,.15) 90%, transparent 100%);
+  mask-image: radial-gradient(ellipse 58% 58% at center, #000 38%, rgba(0,0,0,.95) 53%, rgba(0,0,0,.65) 72%, rgba(0,0,0,.15) 90%, transparent 100%);
+}
