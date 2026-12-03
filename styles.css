@@ -408,7 +408,7 @@ footer .button {margin-left:auto}
 .catalog-cta {display:block;padding:17px}
 .catalog-cta .button {margin-top:14px;width:100%}
 .footer-main {grid-template-columns:1fr 1fr;gap:25px}
-.footer-main>.brand {grid-column:1/-1}
+.footer-main > :is(.brand, .footer-brand) { grid-column: 1 / -1; }
 .footer-bottom {display:block;line-height:1.8}
 .footer-bottom span {display:block;margin:0}
 }
@@ -2013,7 +2013,7 @@ body {font-size:18px;line-height:1.6}
     gap: 14px;
     margin-bottom: 14px;
   }
-  footer .footer-main > .brand { grid-area: 1 / 1; }
+  footer .footer-main > :is(.brand, .footer-brand){ grid-area: 1 / 1; }
   footer .footer-main > .footer-contact { grid-area: 2 / 1; }
 }
 
@@ -2149,3 +2149,11 @@ body {font-size:18px;line-height:1.6}
     filter: none;
   }
 }
+
+.footer-requisites {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
