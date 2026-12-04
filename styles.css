@@ -2169,3 +2169,9 @@ body {font-size:18px;line-height:1.6}
   }
 }
 
+footer .footer-phones a,
+footer .footer-requisites,
+footer .footer-requisites a,
+footer .footer-requisites a[x-apple-data-detectors] {
+  text-decoration: none !important;
+}
