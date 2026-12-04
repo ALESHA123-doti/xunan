@@ -2161,4 +2161,11 @@ body {font-size:18px;line-height:1.6}
   font-weight: 400;
 }
 
+@media (max-width: 700px) {
+  .footer-requisites,
+  .footer-requisites a,
+  .footer-requisites a[x-apple-data-detectors] {
+    color: #fff !important;
+  }
+}
 
